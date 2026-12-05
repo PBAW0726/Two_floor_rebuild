@@ -1,0 +1,4979 @@
+{
+  "summary": {
+    "B0": {
+      "label": "no gate (merge on sight)",
+      "faults": 36,
+      "caught": 0,
+      "escaped": 36,
+      "recall": 0.0,
+      "false_blocks": 0,
+      "benign": 6,
+      "clean_ok": true,
+      "mean_ms": 0,
+      "heldout": 8,
+      "heldout_caught": 0,
+      "heldout_recall": 0.0,
+      "blind": 5,
+      "blind_caught": 0
+    },
+    "B1": {
+      "label": "project unit tests (38)",
+      "faults": 36,
+      "caught": 18,
+      "escaped": 18,
+      "recall": 0.5,
+      "false_blocks": 0,
+      "benign": 6,
+      "clean_ok": true,
+      "mean_ms": 205,
+      "heldout": 8,
+      "heldout_caught": 3,
+      "heldout_recall": 0.375,
+      "blind": 5,
+      "blind_caught": 1
+    },
+    "B2": {
+      "label": "PatchGuard v1 rule set (7 families)",
+      "faults": 36,
+      "caught": 22,
+      "escaped": 14,
+      "recall": 0.611,
+      "false_blocks": 0,
+      "benign": 6,
+      "clean_ok": true,
+      "mean_ms": 218,
+      "heldout": 8,
+      "heldout_caught": 6,
+      "heldout_recall": 0.75,
+      "blind": 5,
+      "blind_caught": 5
+    },
+    "B3": {
+      "label": "v2 without gate/checkpoint/boss/crumble families",
+      "faults": 36,
+      "caught": 30,
+      "escaped": 6,
+      "recall": 0.833,
+      "false_blocks": 0,
+      "benign": 6,
+      "clean_ok": true,
+      "mean_ms": 221,
+      "heldout": 8,
+      "heldout_caught": 7,
+      "heldout_recall": 0.875,
+      "blind": 5,
+      "blind_caught": 5
+    },
+    "Ours": {
+      "label": "PatchGuard v2 (16 families)",
+      "faults": 36,
+      "caught": 36,
+      "escaped": 0,
+      "recall": 1.0,
+      "false_blocks": 0,
+      "benign": 6,
+      "clean_ok": true,
+      "mean_ms": 225,
+      "heldout": 8,
+      "heldout_caught": 7,
+      "heldout_recall": 0.875,
+      "blind": 5,
+      "blind_caught": 5
+    }
+  },
+  "hidden_recall": {
+    "B1": "2/5",
+    "B2": "2/5",
+    "B3": "3/5",
+    "Ours": "5/5"
+  },
+  "rows": [
+    {
+      "policy": "B0",
+      "case": "clean build",
+      "kind": "clean",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F01",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "weakened spring launch",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F02",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "combo no longer speeds the runner",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F04",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "one-way platforms became full walls",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F05",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "landing tolerance narrowed, one-way tops miss",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F06",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "falling off the world stopped costing a life",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F07",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "spring trigger band shrank by 16 px",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F09",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "one key no longer opens a one-key gate",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F10",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "key pickup shrank to the icon, jumps now miss it",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F11",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "a shut gate opens without any key",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F12",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "broken slab takes four times longer to come back",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F13",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "any tile crumbles while the player stands on another",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F14",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "slabs hold three times longer",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F15",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "respawned slab keeps its old timer",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F16",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "respawn lands on the flag pole, not the pad",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F17",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "checkpoint index off by one",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F18",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "respawn at the level ceiling",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F19",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "flag reachable while the boss is alive",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F20",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "stomp tolerance removed, the boss cannot be hurt",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F21",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the boss dies from a single stomp",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F22",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "boss ignores its phase speed curve",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F23",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "score secretly pays for lives",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F24",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "one coin counts twice",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F25",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "best combo forgets earlier chains",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F26",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "combo never expires",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F27",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "step size changed to 50 Hz",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F28",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the clock drifts 3 per cent",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F29",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "a wall clock entered the simulation",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F30",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "state schema grew an undocumented field",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F31",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "reset leaves the coin count from the last run",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F32",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "a fresh Game inherits the old lives",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F33",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "every floor refills the lives",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F34",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "a pit grew to 430 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F35",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the final flag floats 400 px up",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F36",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the boss marker was dropped from the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F37",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "an enemy now floats 40 px above its platform",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "F38",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "a gate now wants two keys but one floor ships one",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H1",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "spring over-tuned, launches past the design height",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H2",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the last gap widened to 240 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H3",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "broken slabs respawn at double speed",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H4",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the boss silently gained a phase",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H5",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the timer reports five hundredths more than it has",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H6",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "state rounds the x coordinate to one decimal",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H7",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "a key sank below the ground, unreachable",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "H8",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "state schema gained a difficulty field",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "Z1",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "coin pickup shrank to two pixels",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "Z2",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the first flag skips straight to the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "Z3",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the state counter is off by one",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "Z4",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "turrets fire across the whole floor",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "Z5",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "the jump was quietly shortened by 110 px/s",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "R1",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "R2",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "R3",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "R4",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "R5",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B0",
+      "case": "R6",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 0,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "clean build",
+      "kind": "clean",
+      "passed": true,
+      "failures": [],
+      "ms": 214,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F01",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 205,
+      "why": "weakened spring launch",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F02",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 207,
+      "why": "combo no longer speeds the runner",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F04",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 211,
+      "why": "one-way platforms became full walls",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F05",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 210,
+      "why": "landing tolerance narrowed, one-way tops miss",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F06",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 211,
+      "why": "falling off the world stopped costing a life",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F07",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 205,
+      "why": "spring trigger band shrank by 16 px",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F09",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 227,
+      "why": "one key no longer opens a one-key gate",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F10",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 257,
+      "why": "key pickup shrank to the icon, jumps now miss it",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F11",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 207,
+      "why": "a shut gate opens without any key",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F12",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 207,
+      "why": "broken slab takes four times longer to come back",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F13",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 205,
+      "why": "any tile crumbles while the player stands on another",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F14",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 206,
+      "why": "slabs hold three times longer",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F15",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 201,
+      "why": "respawned slab keeps its old timer",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F16",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 207,
+      "why": "respawn lands on the flag pole, not the pad",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F17",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 204,
+      "why": "checkpoint index off by one",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F18",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 204,
+      "why": "respawn at the level ceiling",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F19",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 199,
+      "why": "flag reachable while the boss is alive",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F20",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 201,
+      "why": "stomp tolerance removed, the boss cannot be hurt",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F21",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 202,
+      "why": "the boss dies from a single stomp",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F22",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 201,
+      "why": "boss ignores its phase speed curve",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F23",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 203,
+      "why": "score secretly pays for lives",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F24",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 203,
+      "why": "one coin counts twice",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F25",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 202,
+      "why": "best combo forgets earlier chains",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F26",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 203,
+      "why": "combo never expires",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F27",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 199,
+      "why": "step size changed to 50 Hz",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F28",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 204,
+      "why": "the clock drifts 3 per cent",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F29",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 209,
+      "why": "a wall clock entered the simulation",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F30",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 206,
+      "why": "state schema grew an undocumented field",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F31",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 175,
+      "why": "reset leaves the coin count from the last run",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F32",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 175,
+      "why": "a fresh Game inherits the old lives",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F33",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 202,
+      "why": "every floor refills the lives",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F34",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 197,
+      "why": "a pit grew to 430 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F35",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 203,
+      "why": "the final flag floats 400 px up",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F36",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 200,
+      "why": "the boss marker was dropped from the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F37",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 200,
+      "why": "an enemy now floats 40 px above its platform",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "F38",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 200,
+      "why": "a gate now wants two keys but one floor ships one",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H1",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 200,
+      "why": "spring over-tuned, launches past the design height",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H2",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 197,
+      "why": "the last gap widened to 240 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H3",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 205,
+      "why": "broken slabs respawn at double speed",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H4",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 201,
+      "why": "the boss silently gained a phase",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H5",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 200,
+      "why": "the timer reports five hundredths more than it has",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H6",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 203,
+      "why": "state rounds the x coordinate to one decimal",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H7",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 198,
+      "why": "a key sank below the ground, unreachable",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "H8",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 203,
+      "why": "state schema gained a difficulty field",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "Z1",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "UNITTEST",
+          "detail": "suite failed"
+        }
+      ],
+      "ms": 204,
+      "why": "coin pickup shrank to two pixels",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "Z2",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 202,
+      "why": "the first flag skips straight to the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "Z3",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 200,
+      "why": "the state counter is off by one",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "Z4",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 206,
+      "why": "turrets fire across the whole floor",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "Z5",
+      "kind": "blind",
+      "passed": true,
+      "failures": [],
+      "ms": 194,
+      "why": "the jump was quietly shortened by 110 px/s",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "R1",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 200,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "R2",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 209,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "R3",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 214,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "R4",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 205,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "R5",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 211,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B1",
+      "case": "R6",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 265,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "clean build",
+      "kind": "clean",
+      "passed": true,
+      "failures": [],
+      "ms": 259,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F01",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 241,
+      "why": "weakened spring launch",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F02",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 236,
+      "why": "combo no longer speeds the runner",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F04",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 8ed1c1f6c214073b, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 8ed1c1f6c214073b, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 76,
+      "why": "one-way platforms became full walls",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F05",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 6077fa69e50479b0, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 2d552d4ce073fe0e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 239,
+      "why": "landing tolerance narrowed, one-way tops miss",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F06",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 239,
+      "why": "falling off the world stopped costing a life",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F07",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 239,
+      "why": "spring trigger band shrank by 16 px",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F09",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 243,
+      "why": "one key no longer opens a one-key gate",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F10",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 455964da20e856e4, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 64c32bd3c592cc61, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 267,
+      "why": "key pickup shrank to the icon, jumps now miss it",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F11",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 238,
+      "why": "a shut gate opens without any key",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F12",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 243,
+      "why": "broken slab takes four times longer to come back",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F13",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 411be466ba944aca, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 411be466ba944aca, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 81,
+      "why": "any tile crumbles while the player stands on another",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F14",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 249,
+      "why": "slabs hold three times longer",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F15",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 244,
+      "why": "respawned slab keeps its old timer",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F16",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest f46f3d9b5a646d47, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest da94dda91a4a3238, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 245,
+      "why": "respawn lands on the flag pole, not the pad",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F17",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest e92692c2636c8a53, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest dd6cc1135a8884b0, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 245,
+      "why": "checkpoint index off by one",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F18",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest eb5c2960d217d37e, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest e121f029365fb84a, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 245,
+      "why": "respawn at the level ceiling",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F19",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c1e98d7fb24641b8, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c1e98d7fb24641b8, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 165,
+      "why": "flag reachable while the boss is alive",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F20",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 802129101f3fded7, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 802129101f3fded7, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 186,
+      "why": "stomp tolerance removed, the boss cannot be hurt",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F21",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 583fa69a753f91c2, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 583fa69a753f91c2, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 167,
+      "why": "the boss dies from a single stomp",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F22",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c7245898098587c4, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c7245898098587c4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 169,
+      "why": "boss ignores its phase speed curve",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F23",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 0: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 20: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 40: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 60: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 80: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 100: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 120: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 140: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 160: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 180: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 200: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 220: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 240: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 260: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 280: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 300: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 320: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 340: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 360: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c899e8862b643c59, golden f9d03f3764b1cfee"
+        }
+      ],
+      "ms": 244,
+      "why": "score secretly pays for lives",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F24",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest eaeb2a48b87e71fe, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 6747575408275114, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 241,
+      "why": "one coin counts twice",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F25",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 238,
+      "why": "best combo forgets earlier chains",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F26",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 238,
+      "why": "combo never expires",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F27",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "TIME",
+          "detail": "600 fixed steps measure 12.0000 s, not 10.0000"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 59ffd694abdfb5da, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest afe47035ecc9a03e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 246,
+      "why": "step size changed to 50 Hz",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F28",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "TIME",
+          "detail": "600 fixed steps measure 10.3000 s, not 10.0000"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 54e5a9d91c3c25d3, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 477017bdd5f182ec, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 240,
+      "why": "the clock drifts 3 per cent",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F29",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 243,
+      "why": "a wall clock entered the simulation",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F30",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 54b682cbf3794be1, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 9a937686cec0ef55, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 238,
+      "why": "state schema grew an undocumented field",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F31",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A crashed: AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B crashed: AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "SPEC",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "CONS",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "CAP",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "DET",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        }
+      ],
+      "ms": 12,
+      "why": "reset leaves the coin count from the last run",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F32",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A crashed: AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B crashed: AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "SPEC",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "CONS",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "CAP",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "DET",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        }
+      ],
+      "ms": 16,
+      "why": "a fresh Game inherits the old lives",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F33",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 238,
+      "why": "every floor refills the lives",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F34",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 2 has a 450 px pit, jump reaches 201"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 7b0904ef41b21c9e, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7b0904ef41b21c9e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 131,
+      "why": "a pit grew to 430 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F35",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 flag hovers 400 px above its platform"
+        }
+      ],
+      "ms": 237,
+      "why": "the final flag floats 400 px up",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F36",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 has no boss guarding the flag"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest cd0f54f22a7845e0, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest cd0f54f22a7845e0, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 165,
+      "why": "the boss marker was dropped from the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F37",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 enemy at x=1390 floats"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest b165bb361aa6a415, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 19bd819259f81906, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 239,
+      "why": "an enemy now floats 40 px above its platform",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "F38",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 244,
+      "why": "a gate now wants two keys but one floor ships one",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H1",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 238,
+      "why": "spring over-tuned, launches past the design height",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H2",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 2 enemy at x=2900 floats"
+        },
+        {
+          "family": "DATA",
+          "detail": "floor 2 flag stands off the ground"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 8613e0db4f19b749, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c5868df5a83663b4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 238,
+      "why": "the last gap widened to 240 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H3",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 241,
+      "why": "broken slabs respawn at double speed",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H4",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 4bc3761f1c6dcbf5, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7484d1e1b35f1773, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 241,
+      "why": "the boss silently gained a phase",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H5",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 0: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 20: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 40: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 60: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 80: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 100: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 120: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 140: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 160: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 180: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 200: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 220: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 240: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 260: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 280: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 300: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 320: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 340: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 360: clock and timer disagree"
+        },
+        {
+          "family": "TIME",
+          "detail": "the clock and the timer disagree"
+        }
+      ],
+      "ms": 240,
+      "why": "the timer reports five hundredths more than it has",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H6",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest d21af1b1d8503844, golden f9d03f3764b1cfee"
+        }
+      ],
+      "ms": 238,
+      "why": "state rounds the x coordinate to one decimal",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H7",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 1 key at x=560 floats"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 3826670f952871cf, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 6e9c44b30fb560ee, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 240,
+      "why": "a key sank below the ground, unreachable",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "H8",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest de7d2530888d136a, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest f0837d2fe90369aa, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 245,
+      "why": "state schema gained a difficulty field",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "Z1",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 967c4756a92b6377, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest ffc51fbec8957e0f, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 236,
+      "why": "coin pickup shrank to two pixels",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "Z2",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 1ebbd5f73793f499, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 1ebbd5f73793f499, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 207,
+      "why": "the first flag skips straight to the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "Z3",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 37177a9478cecf7c, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 28065b69d092f34c, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 239,
+      "why": "the state counter is off by one",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "Z4",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 7334504174db0d39, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7334504174db0d39, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 216,
+      "why": "turrets fire across the whole floor",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "Z5",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 3e0a4aa5ecff8f3b, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest ced9fd5e24b908c4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 254,
+      "why": "the jump was quietly shortened by 110 px/s",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "R1",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 238,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "R2",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 240,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "R3",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 241,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "R4",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 240,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "R5",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 240,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B2",
+      "case": "R6",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 236,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "clean build",
+      "kind": "clean",
+      "passed": true,
+      "failures": [],
+      "ms": 244,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F01",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPRING",
+          "detail": "the spring lifts 26 px, design 205"
+        }
+      ],
+      "ms": 243,
+      "why": "weakened spring launch",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F02",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "MOVE",
+          "detail": "two stomps give 146.7 px in 40 steps, design 170.1"
+        }
+      ],
+      "ms": 240,
+      "why": "combo no longer speeds the runner",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F04",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 8ed1c1f6c214073b, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 8ed1c1f6c214073b, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 80,
+      "why": "one-way platforms became full walls",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F05",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 6077fa69e50479b0, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 2d552d4ce073fe0e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 246,
+      "why": "landing tolerance narrowed, one-way tops miss",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F06",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "MOVE",
+          "detail": "falling 120 px below the level cost nothing"
+        }
+      ],
+      "ms": 245,
+      "why": "falling off the world stopped costing a life",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F07",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPRING",
+          "detail": "feet 4 px below the pad did not launch"
+        }
+      ],
+      "ms": 246,
+      "why": "spring trigger band shrank by 16 px",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F09",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 246,
+      "why": "one key no longer opens a one-key gate",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F10",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 455964da20e856e4, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 64c32bd3c592cc61, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 275,
+      "why": "key pickup shrank to the icon, jumps now miss it",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F11",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "MOVE",
+          "detail": "the player is 98.0 px inside a shut gate"
+        }
+      ],
+      "ms": 240,
+      "why": "a shut gate opens without any key",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F12",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 243,
+      "why": "broken slab takes four times longer to come back",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F13",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 411be466ba944aca, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 411be466ba944aca, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 85,
+      "why": "any tile crumbles while the player stands on another",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F14",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 242,
+      "why": "slabs hold three times longer",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F15",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 242,
+      "why": "respawned slab keeps its old timer",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F16",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest f46f3d9b5a646d47, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest da94dda91a4a3238, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 241,
+      "why": "respawn lands on the flag pole, not the pad",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F17",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest e92692c2636c8a53, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest dd6cc1135a8884b0, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 242,
+      "why": "checkpoint index off by one",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F18",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest eb5c2960d217d37e, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest e121f029365fb84a, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 243,
+      "why": "respawn at the level ceiling",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F19",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c1e98d7fb24641b8, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c1e98d7fb24641b8, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 165,
+      "why": "flag reachable while the boss is alive",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F20",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "COMBO",
+          "detail": "a stomp after 17 quiet steps restarts at 2, not 1"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 802129101f3fded7, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 802129101f3fded7, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 184,
+      "why": "stomp tolerance removed, the boss cannot be hurt",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F21",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 583fa69a753f91c2, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 583fa69a753f91c2, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 170,
+      "why": "the boss dies from a single stomp",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F22",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c7245898098587c4, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c7245898098587c4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 169,
+      "why": "boss ignores its phase speed curve",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F23",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 0: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 20: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 40: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 60: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 80: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 100: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 120: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 140: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 160: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 180: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 200: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 220: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 240: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 260: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 280: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 300: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 320: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 340: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 360: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c899e8862b643c59, golden f9d03f3764b1cfee"
+        }
+      ],
+      "ms": 242,
+      "why": "score secretly pays for lives",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F24",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest eaeb2a48b87e71fe, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 6747575408275114, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 242,
+      "why": "one coin counts twice",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F25",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "COMBO",
+          "detail": "the best combo fell to 1"
+        }
+      ],
+      "ms": 245,
+      "why": "best combo forgets earlier chains",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F26",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "COMBO",
+          "detail": "a stomp after 17 quiet steps restarts at 3, not 1"
+        }
+      ],
+      "ms": 247,
+      "why": "combo never expires",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F27",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "DT is 0.020000, the design fixes 1/60"
+        },
+        {
+          "family": "TIME",
+          "detail": "600 fixed steps measure 12.0000 s, not 10.0000"
+        },
+        {
+          "family": "MOVE",
+          "detail": "two stomps give 204.2 px in 40 steps, design 170.1"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 59ffd694abdfb5da, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest afe47035ecc9a03e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 249,
+      "why": "step size changed to 50 Hz",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F28",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "TIME",
+          "detail": "600 fixed steps measure 10.3000 s, not 10.0000"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 54e5a9d91c3c25d3, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 477017bdd5f182ec, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 246,
+      "why": "the clock drifts 3 per cent",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F29",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "rules.py uses time.time( (wall clock)"
+        },
+        {
+          "family": "META",
+          "detail": "rules.py uses import time (wall clock)"
+        }
+      ],
+      "ms": 248,
+      "why": "a wall clock entered the simulation",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F30",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "state keys drifted: ['fps']"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 54b682cbf3794be1, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 9a937686cec0ef55, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 249,
+      "why": "state schema grew an undocumented field",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F31",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A crashed: AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B crashed: AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "META",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "SPEC",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "CONS",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "CAP",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "DET",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        }
+      ],
+      "ms": 16,
+      "why": "reset leaves the coin count from the last run",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F32",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A crashed: AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B crashed: AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "META",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "SPEC",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "CONS",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "CAP",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "DET",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "MOVE",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        }
+      ],
+      "ms": 19,
+      "why": "a fresh Game inherits the old lives",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F33",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 242,
+      "why": "every floor refills the lives",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F34",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 2 has a 450 px pit, jump reaches 201"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 7b0904ef41b21c9e, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7b0904ef41b21c9e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 136,
+      "why": "a pit grew to 430 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F35",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 flag hovers 400 px above its platform"
+        }
+      ],
+      "ms": 242,
+      "why": "the final flag floats 400 px up",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F36",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 has no boss guarding the flag"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest cd0f54f22a7845e0, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest cd0f54f22a7845e0, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 172,
+      "why": "the boss marker was dropped from the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F37",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 enemy at x=1390 floats"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest b165bb361aa6a415, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 19bd819259f81906, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 240,
+      "why": "an enemy now floats 40 px above its platform",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "F38",
+      "kind": "fault",
+      "passed": true,
+      "failures": [],
+      "ms": 247,
+      "why": "a gate now wants two keys but one floor ships one",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H1",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPRING",
+          "detail": "the spring over-launches to 305 px, design 205"
+        }
+      ],
+      "ms": 242,
+      "why": "spring over-tuned, launches past the design height",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H2",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 2 enemy at x=2900 floats"
+        },
+        {
+          "family": "DATA",
+          "detail": "floor 2 flag stands off the ground"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 8613e0db4f19b749, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c5868df5a83663b4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 243,
+      "why": "the last gap widened to 240 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H3",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 240,
+      "why": "broken slabs respawn at double speed",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H4",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 4bc3761f1c6dcbf5, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7484d1e1b35f1773, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 241,
+      "why": "the boss silently gained a phase",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H5",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 0: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 20: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 40: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 60: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 80: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 100: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 120: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 140: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 160: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 180: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 200: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 220: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 240: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 260: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 280: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 300: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 320: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 340: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 360: clock and timer disagree"
+        },
+        {
+          "family": "TIME",
+          "detail": "the clock and the timer disagree"
+        }
+      ],
+      "ms": 241,
+      "why": "the timer reports five hundredths more than it has",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H6",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest d21af1b1d8503844, golden f9d03f3764b1cfee"
+        }
+      ],
+      "ms": 240,
+      "why": "state rounds the x coordinate to one decimal",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H7",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 1 key at x=560 floats"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 3826670f952871cf, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 6e9c44b30fb560ee, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 245,
+      "why": "a key sank below the ground, unreachable",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "H8",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "state keys drifted: ['difficulty']"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest de7d2530888d136a, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest f0837d2fe90369aa, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 244,
+      "why": "state schema gained a difficulty field",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "Z1",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 967c4756a92b6377, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest ffc51fbec8957e0f, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 243,
+      "why": "coin pickup shrank to two pixels",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "Z2",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 1ebbd5f73793f499, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 1ebbd5f73793f499, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 212,
+      "why": "the first flag skips straight to the last floor",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "Z3",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 37177a9478cecf7c, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 28065b69d092f34c, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 241,
+      "why": "the state counter is off by one",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "Z4",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 7334504174db0d39, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7334504174db0d39, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 218,
+      "why": "turrets fire across the whole floor",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "Z5",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 3e0a4aa5ecff8f3b, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest ced9fd5e24b908c4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 254,
+      "why": "the jump was quietly shortened by 110 px/s",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "R1",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 248,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "R2",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 246,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "R3",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 247,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "R4",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 240,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "R5",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 242,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "B3",
+      "case": "R6",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 240,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "clean build",
+      "kind": "clean",
+      "passed": true,
+      "failures": [],
+      "ms": 246,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F01",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPRING",
+          "detail": "the spring lifts 26 px, design 205"
+        }
+      ],
+      "ms": 255,
+      "why": "weakened spring launch",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F02",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "MOVE",
+          "detail": "two stomps give 146.7 px in 40 steps, design 170.1"
+        }
+      ],
+      "ms": 244,
+      "why": "combo no longer speeds the runner",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F04",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 8ed1c1f6c214073b, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 8ed1c1f6c214073b, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 84,
+      "why": "one-way platforms became full walls",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F05",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "CRUMB",
+          "detail": "a slab held for 44 steps never breaks"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 6077fa69e50479b0, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 2d552d4ce073fe0e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 244,
+      "why": "landing tolerance narrowed, one-way tops miss",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F06",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "MOVE",
+          "detail": "falling 120 px below the level cost nothing"
+        }
+      ],
+      "ms": 245,
+      "why": "falling off the world stopped costing a life",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F07",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPRING",
+          "detail": "feet 4 px below the pad did not launch"
+        }
+      ],
+      "ms": 247,
+      "why": "spring trigger band shrank by 16 px",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F09",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DOOR",
+          "detail": "one key did not open a one-key gate"
+        }
+      ],
+      "ms": 250,
+      "why": "one key no longer opens a one-key gate",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F10",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 455964da20e856e4, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 64c32bd3c592cc61, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 281,
+      "why": "key pickup shrank to the icon, jumps now miss it",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F11",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "MOVE",
+          "detail": "the player is 98.0 px inside a shut gate"
+        }
+      ],
+      "ms": 244,
+      "why": "a shut gate opens without any key",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F12",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "CRUMB",
+          "detail": "a broken slab never came back"
+        }
+      ],
+      "ms": 247,
+      "why": "broken slab takes four times longer to come back",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F13",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 411be466ba944aca, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 411be466ba944aca, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 87,
+      "why": "any tile crumbles while the player stands on another",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F14",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "CRUMB",
+          "detail": "a slab held for 44 steps never breaks"
+        }
+      ],
+      "ms": 245,
+      "why": "slabs hold three times longer",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F15",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "CRUMB",
+          "detail": "a respawned slab breaks again at once"
+        }
+      ],
+      "ms": 248,
+      "why": "respawned slab keeps its old timer",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F16",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest f46f3d9b5a646d47, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest da94dda91a4a3238, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 247,
+      "why": "respawn lands on the flag pole, not the pad",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F17",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "CP",
+          "detail": "walking through the first checkpoint did not arm it"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest e92692c2636c8a53, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest dd6cc1135a8884b0, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 245,
+      "why": "checkpoint index off by one",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F18",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest eb5c2960d217d37e, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest e121f029365fb84a, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 247,
+      "why": "respawn at the level ceiling",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F19",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "BOSS",
+          "detail": "the flag was reachable with the boss alive"
+        },
+        {
+          "family": "BOSS",
+          "detail": "a stomp from above did not hurt the boss"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c1e98d7fb24641b8, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c1e98d7fb24641b8, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 169,
+      "why": "flag reachable while the boss is alive",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F20",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "BOSS",
+          "detail": "a stomp from above did not hurt the boss"
+        },
+        {
+          "family": "COMBO",
+          "detail": "a stomp after 17 quiet steps restarts at 2, not 1"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 802129101f3fded7, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 802129101f3fded7, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 190,
+      "why": "stomp tolerance removed, the boss cannot be hurt",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F21",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 583fa69a753f91c2, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 583fa69a753f91c2, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 175,
+      "why": "the boss dies from a single stomp",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F22",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c7245898098587c4, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c7245898098587c4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 177,
+      "why": "boss ignores its phase speed curve",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F23",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 0: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 20: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 40: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 60: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 80: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 100: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 120: score 3 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 140: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 160: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 180: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 200: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 220: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 240: score 2 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 260: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 280: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 300: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 320: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 340: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 360: score 1 != 10*(0+0)"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest c899e8862b643c59, golden f9d03f3764b1cfee"
+        }
+      ],
+      "ms": 256,
+      "why": "score secretly pays for lives",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F24",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest eaeb2a48b87e71fe, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 6747575408275114, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 249,
+      "why": "one coin counts twice",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F25",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "COMBO",
+          "detail": "the best combo fell to 1"
+        }
+      ],
+      "ms": 245,
+      "why": "best combo forgets earlier chains",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F26",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "COMBO",
+          "detail": "a stomp after 17 quiet steps restarts at 3, not 1"
+        }
+      ],
+      "ms": 248,
+      "why": "combo never expires",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F27",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "DT is 0.020000, the design fixes 1/60"
+        },
+        {
+          "family": "TIME",
+          "detail": "600 fixed steps measure 12.0000 s, not 10.0000"
+        },
+        {
+          "family": "MOVE",
+          "detail": "two stomps give 204.2 px in 40 steps, design 170.1"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 59ffd694abdfb5da, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest afe47035ecc9a03e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 250,
+      "why": "step size changed to 50 Hz",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F28",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "TIME",
+          "detail": "600 fixed steps measure 10.3000 s, not 10.0000"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 54e5a9d91c3c25d3, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 477017bdd5f182ec, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 248,
+      "why": "the clock drifts 3 per cent",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F29",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "rules.py uses time.time( (wall clock)"
+        },
+        {
+          "family": "META",
+          "detail": "rules.py uses import time (wall clock)"
+        }
+      ],
+      "ms": 250,
+      "why": "a wall clock entered the simulation",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F30",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "state keys drifted: ['fps']"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 54b682cbf3794be1, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 9a937686cec0ef55, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 248,
+      "why": "state schema grew an undocumented field",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F31",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A crashed: AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B crashed: AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "META",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "SPEC",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "CONS",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "CAP",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "DET",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        },
+        {
+          "family": "CRUMB",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'collected'\")"
+        }
+      ],
+      "ms": 17,
+      "why": "reset leaves the coin count from the last run",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F32",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A crashed: AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B crashed: AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "META",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "SPEC",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "CONS",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "CAP",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "DET",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "CP",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        },
+        {
+          "family": "MOVE",
+          "detail": "family raised AttributeError(\"'Game' object has no attribute 'lives'\")"
+        }
+      ],
+      "ms": 24,
+      "why": "a fresh Game inherits the old lives",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F33",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "CARRY",
+          "detail": "a floor change reset the lives"
+        }
+      ],
+      "ms": 245,
+      "why": "every floor refills the lives",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F34",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 2 has a 450 px pit, jump reaches 201"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 7b0904ef41b21c9e, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7b0904ef41b21c9e, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 140,
+      "why": "a pit grew to 430 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F35",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 flag hovers 400 px above its platform"
+        }
+      ],
+      "ms": 250,
+      "why": "the final flag floats 400 px up",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F36",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 has no boss guarding the flag"
+        },
+        {
+          "family": "BOSS",
+          "detail": "the flag was reachable with the boss alive"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest cd0f54f22a7845e0, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest cd0f54f22a7845e0, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 174,
+      "why": "the boss marker was dropped from the last floor",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F37",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 3 enemy at x=1390 floats"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest b165bb361aa6a415, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 19bd819259f81906, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 246,
+      "why": "an enemy now floats 40 px above its platform",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "F38",
+      "kind": "fault",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DOOR",
+          "detail": "one key did not open a one-key gate"
+        }
+      ],
+      "ms": 250,
+      "why": "a gate now wants two keys but one floor ships one",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H1",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPRING",
+          "detail": "the spring over-launches to 305 px, design 205"
+        }
+      ],
+      "ms": 247,
+      "why": "spring over-tuned, launches past the design height",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H2",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 2 enemy at x=2900 floats"
+        },
+        {
+          "family": "DATA",
+          "detail": "floor 2 flag stands off the ground"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 8613e0db4f19b749, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest c5868df5a83663b4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 246,
+      "why": "the last gap widened to 240 px, past the jump",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H3",
+      "kind": "heldout",
+      "passed": true,
+      "failures": [],
+      "ms": 246,
+      "why": "broken slabs respawn at double speed",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H4",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "BOSS",
+          "detail": "the boss has 4 phases, the design fixes three"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 4bc3761f1c6dcbf5, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7484d1e1b35f1773, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 248,
+      "why": "the boss silently gained a phase",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H5",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 0: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 20: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 40: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 60: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 80: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 100: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 120: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 140: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 160: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 180: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 200: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 220: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 240: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 260: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 280: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 300: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 320: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 340: clock and timer disagree"
+        },
+        {
+          "family": "SPEC",
+          "detail": "floor 1 step 360: clock and timer disagree"
+        },
+        {
+          "family": "TIME",
+          "detail": "the clock and the timer disagree"
+        }
+      ],
+      "ms": 247,
+      "why": "the timer reports five hundredths more than it has",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H6",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest d21af1b1d8503844, golden f9d03f3764b1cfee"
+        }
+      ],
+      "ms": 252,
+      "why": "state rounds the x coordinate to one decimal",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H7",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "DATA",
+          "detail": "floor 1 key at x=560 floats"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 3826670f952871cf, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 6e9c44b30fb560ee, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 247,
+      "why": "a key sank below the ground, unreachable",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "H8",
+      "kind": "heldout",
+      "passed": false,
+      "failures": [
+        {
+          "family": "META",
+          "detail": "state keys drifted: ['difficulty']"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest de7d2530888d136a, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest f0837d2fe90369aa, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 254,
+      "why": "state schema gained a difficulty field",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "Z1",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 967c4756a92b6377, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest ffc51fbec8957e0f, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 244,
+      "why": "coin pickup shrank to two pixels",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "Z2",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "CARRY",
+          "detail": "reaching the flag did not advance the floor"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 1ebbd5f73793f499, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 1ebbd5f73793f499, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 213,
+      "why": "the first flag skips straight to the last floor",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "Z3",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 37177a9478cecf7c, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 28065b69d092f34c, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 246,
+      "why": "the state counter is off by one",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "Z4",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 7334504174db0d39, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest 7334504174db0d39, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 224,
+      "why": "turrets fire across the whole floor",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "Z5",
+      "kind": "blind",
+      "passed": false,
+      "failures": [
+        {
+          "family": "GOLD",
+          "detail": "scenario A digest 3e0a4aa5ecff8f3b, golden f9d03f3764b1cfee"
+        },
+        {
+          "family": "GOLD",
+          "detail": "scenario B digest ced9fd5e24b908c4, golden 9bb36cde75d910ae"
+        }
+      ],
+      "ms": 264,
+      "why": "the jump was quietly shortened by 110 px/s",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "R1",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 251,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "R2",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 249,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "R3",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 250,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "R4",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 247,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "R5",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 250,
+      "why": "",
+      "error": ""
+    },
+    {
+      "policy": "Ours",
+      "case": "R6",
+      "kind": "benign",
+      "passed": true,
+      "failures": [],
+      "ms": 250,
+      "why": "",
+      "error": ""
+    }
+  ],
+  "detail": {
+    "F01": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F02": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F04": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F05": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F06": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F07": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F09": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "pass",
+      "B3": "pass",
+      "Ours": "fail"
+    },
+    "F10": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F11": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F12": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "pass",
+      "B3": "pass",
+      "Ours": "fail"
+    },
+    "F13": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F14": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "pass",
+      "Ours": "fail"
+    },
+    "F15": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "pass",
+      "Ours": "fail"
+    },
+    "F16": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F17": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F18": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F19": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F20": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F21": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F22": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F23": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F24": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F25": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F26": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F27": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F28": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F29": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F30": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F31": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F32": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F33": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "pass",
+      "Ours": "fail"
+    },
+    "F34": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F35": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F36": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F37": {
+      "B0": "pass",
+      "B1": "fail",
+      "B2": "fail",
+      "B3": "fail",
+      "Ours": "fail"
+    },
+    "F38": {
+      "B0": "pass",
+      "B1": "pass",
+      "B2": "pass",
+      "B3": "pass",
+      "Ours": "fail"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "A": {
+    "digest": "f9d03f3764b1cfee",
+    "jump_every": 45,
+    "steps": 3600
+  },
+  "B": {
+    "digest": "9bb36cde75d910ae",
+    "jump_every": 33,
+    "steps": 5400
+  }
+}

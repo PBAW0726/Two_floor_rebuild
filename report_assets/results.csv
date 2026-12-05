@@ -1,0 +1,281 @@
+policy,case,kind,passed,ms,why
+B0,clean build,clean,True,0,
+B0,F01,fault,True,0,weakened spring launch
+B0,F02,fault,True,0,combo no longer speeds the runner
+B0,F04,fault,True,0,one-way platforms became full walls
+B0,F05,fault,True,0,"landing tolerance narrowed, one-way tops miss"
+B0,F06,fault,True,0,falling off the world stopped costing a life
+B0,F07,fault,True,0,spring trigger band shrank by 16 px
+B0,F09,fault,True,0,one key no longer opens a one-key gate
+B0,F10,fault,True,0,"key pickup shrank to the icon, jumps now miss it"
+B0,F11,fault,True,0,a shut gate opens without any key
+B0,F12,fault,True,0,broken slab takes four times longer to come back
+B0,F13,fault,True,0,any tile crumbles while the player stands on another
+B0,F14,fault,True,0,slabs hold three times longer
+B0,F15,fault,True,0,respawned slab keeps its old timer
+B0,F16,fault,True,0,"respawn lands on the flag pole, not the pad"
+B0,F17,fault,True,0,checkpoint index off by one
+B0,F18,fault,True,0,respawn at the level ceiling
+B0,F19,fault,True,0,flag reachable while the boss is alive
+B0,F20,fault,True,0,"stomp tolerance removed, the boss cannot be hurt"
+B0,F21,fault,True,0,the boss dies from a single stomp
+B0,F22,fault,True,0,boss ignores its phase speed curve
+B0,F23,fault,True,0,score secretly pays for lives
+B0,F24,fault,True,0,one coin counts twice
+B0,F25,fault,True,0,best combo forgets earlier chains
+B0,F26,fault,True,0,combo never expires
+B0,F27,fault,True,0,step size changed to 50 Hz
+B0,F28,fault,True,0,the clock drifts 3 per cent
+B0,F29,fault,True,0,a wall clock entered the simulation
+B0,F30,fault,True,0,state schema grew an undocumented field
+B0,F31,fault,True,0,reset leaves the coin count from the last run
+B0,F32,fault,True,0,a fresh Game inherits the old lives
+B0,F33,fault,True,0,every floor refills the lives
+B0,F34,fault,True,0,"a pit grew to 430 px, past the jump"
+B0,F35,fault,True,0,the final flag floats 400 px up
+B0,F36,fault,True,0,the boss marker was dropped from the last floor
+B0,F37,fault,True,0,an enemy now floats 40 px above its platform
+B0,F38,fault,True,0,a gate now wants two keys but one floor ships one
+B0,H1,heldout,True,0,"spring over-tuned, launches past the design height"
+B0,H2,heldout,True,0,"the last gap widened to 240 px, past the jump"
+B0,H3,heldout,True,0,broken slabs respawn at double speed
+B0,H4,heldout,True,0,the boss silently gained a phase
+B0,H5,heldout,True,0,the timer reports five hundredths more than it has
+B0,H6,heldout,True,0,state rounds the x coordinate to one decimal
+B0,H7,heldout,True,0,"a key sank below the ground, unreachable"
+B0,H8,heldout,True,0,state schema gained a difficulty field
+B0,Z1,blind,True,0,coin pickup shrank to two pixels
+B0,Z2,blind,True,0,the first flag skips straight to the last floor
+B0,Z3,blind,True,0,the state counter is off by one
+B0,Z4,blind,True,0,turrets fire across the whole floor
+B0,Z5,blind,True,0,the jump was quietly shortened by 110 px/s
+B0,R1,benign,True,0,
+B0,R2,benign,True,0,
+B0,R3,benign,True,0,
+B0,R4,benign,True,0,
+B0,R5,benign,True,0,
+B0,R6,benign,True,0,
+B1,clean build,clean,True,214,
+B1,F01,fault,False,205,weakened spring launch
+B1,F02,fault,True,207,combo no longer speeds the runner
+B1,F04,fault,True,211,one-way platforms became full walls
+B1,F05,fault,False,210,"landing tolerance narrowed, one-way tops miss"
+B1,F06,fault,False,211,falling off the world stopped costing a life
+B1,F07,fault,True,205,spring trigger band shrank by 16 px
+B1,F09,fault,False,227,one key no longer opens a one-key gate
+B1,F10,fault,False,257,"key pickup shrank to the icon, jumps now miss it"
+B1,F11,fault,False,207,a shut gate opens without any key
+B1,F12,fault,False,207,broken slab takes four times longer to come back
+B1,F13,fault,False,205,any tile crumbles while the player stands on another
+B1,F14,fault,True,206,slabs hold three times longer
+B1,F15,fault,True,201,respawned slab keeps its old timer
+B1,F16,fault,True,207,"respawn lands on the flag pole, not the pad"
+B1,F17,fault,False,204,checkpoint index off by one
+B1,F18,fault,True,204,respawn at the level ceiling
+B1,F19,fault,False,199,flag reachable while the boss is alive
+B1,F20,fault,False,201,"stomp tolerance removed, the boss cannot be hurt"
+B1,F21,fault,True,202,the boss dies from a single stomp
+B1,F22,fault,True,201,boss ignores its phase speed curve
+B1,F23,fault,False,203,score secretly pays for lives
+B1,F24,fault,False,203,one coin counts twice
+B1,F25,fault,True,202,best combo forgets earlier chains
+B1,F26,fault,True,203,combo never expires
+B1,F27,fault,False,199,step size changed to 50 Hz
+B1,F28,fault,False,204,the clock drifts 3 per cent
+B1,F29,fault,True,209,a wall clock entered the simulation
+B1,F30,fault,True,206,state schema grew an undocumented field
+B1,F31,fault,False,175,reset leaves the coin count from the last run
+B1,F32,fault,False,175,a fresh Game inherits the old lives
+B1,F33,fault,True,202,every floor refills the lives
+B1,F34,fault,True,197,"a pit grew to 430 px, past the jump"
+B1,F35,fault,True,203,the final flag floats 400 px up
+B1,F36,fault,True,200,the boss marker was dropped from the last floor
+B1,F37,fault,False,200,an enemy now floats 40 px above its platform
+B1,F38,fault,True,200,a gate now wants two keys but one floor ships one
+B1,H1,heldout,True,200,"spring over-tuned, launches past the design height"
+B1,H2,heldout,False,197,"the last gap widened to 240 px, past the jump"
+B1,H3,heldout,False,205,broken slabs respawn at double speed
+B1,H4,heldout,True,201,the boss silently gained a phase
+B1,H5,heldout,False,200,the timer reports five hundredths more than it has
+B1,H6,heldout,True,203,state rounds the x coordinate to one decimal
+B1,H7,heldout,True,198,"a key sank below the ground, unreachable"
+B1,H8,heldout,True,203,state schema gained a difficulty field
+B1,Z1,blind,False,204,coin pickup shrank to two pixels
+B1,Z2,blind,True,202,the first flag skips straight to the last floor
+B1,Z3,blind,True,200,the state counter is off by one
+B1,Z4,blind,True,206,turrets fire across the whole floor
+B1,Z5,blind,True,194,the jump was quietly shortened by 110 px/s
+B1,R1,benign,True,200,
+B1,R2,benign,True,209,
+B1,R3,benign,True,214,
+B1,R4,benign,True,205,
+B1,R5,benign,True,211,
+B1,R6,benign,True,265,
+B2,clean build,clean,True,259,
+B2,F01,fault,True,241,weakened spring launch
+B2,F02,fault,True,236,combo no longer speeds the runner
+B2,F04,fault,False,76,one-way platforms became full walls
+B2,F05,fault,False,239,"landing tolerance narrowed, one-way tops miss"
+B2,F06,fault,True,239,falling off the world stopped costing a life
+B2,F07,fault,True,239,spring trigger band shrank by 16 px
+B2,F09,fault,True,243,one key no longer opens a one-key gate
+B2,F10,fault,False,267,"key pickup shrank to the icon, jumps now miss it"
+B2,F11,fault,True,238,a shut gate opens without any key
+B2,F12,fault,True,243,broken slab takes four times longer to come back
+B2,F13,fault,False,81,any tile crumbles while the player stands on another
+B2,F14,fault,True,249,slabs hold three times longer
+B2,F15,fault,True,244,respawned slab keeps its old timer
+B2,F16,fault,False,245,"respawn lands on the flag pole, not the pad"
+B2,F17,fault,False,245,checkpoint index off by one
+B2,F18,fault,False,245,respawn at the level ceiling
+B2,F19,fault,False,165,flag reachable while the boss is alive
+B2,F20,fault,False,186,"stomp tolerance removed, the boss cannot be hurt"
+B2,F21,fault,False,167,the boss dies from a single stomp
+B2,F22,fault,False,169,boss ignores its phase speed curve
+B2,F23,fault,False,244,score secretly pays for lives
+B2,F24,fault,False,241,one coin counts twice
+B2,F25,fault,True,238,best combo forgets earlier chains
+B2,F26,fault,True,238,combo never expires
+B2,F27,fault,False,246,step size changed to 50 Hz
+B2,F28,fault,False,240,the clock drifts 3 per cent
+B2,F29,fault,True,243,a wall clock entered the simulation
+B2,F30,fault,False,238,state schema grew an undocumented field
+B2,F31,fault,False,12,reset leaves the coin count from the last run
+B2,F32,fault,False,16,a fresh Game inherits the old lives
+B2,F33,fault,True,238,every floor refills the lives
+B2,F34,fault,False,131,"a pit grew to 430 px, past the jump"
+B2,F35,fault,False,237,the final flag floats 400 px up
+B2,F36,fault,False,165,the boss marker was dropped from the last floor
+B2,F37,fault,False,239,an enemy now floats 40 px above its platform
+B2,F38,fault,True,244,a gate now wants two keys but one floor ships one
+B2,H1,heldout,True,238,"spring over-tuned, launches past the design height"
+B2,H2,heldout,False,238,"the last gap widened to 240 px, past the jump"
+B2,H3,heldout,True,241,broken slabs respawn at double speed
+B2,H4,heldout,False,241,the boss silently gained a phase
+B2,H5,heldout,False,240,the timer reports five hundredths more than it has
+B2,H6,heldout,False,238,state rounds the x coordinate to one decimal
+B2,H7,heldout,False,240,"a key sank below the ground, unreachable"
+B2,H8,heldout,False,245,state schema gained a difficulty field
+B2,Z1,blind,False,236,coin pickup shrank to two pixels
+B2,Z2,blind,False,207,the first flag skips straight to the last floor
+B2,Z3,blind,False,239,the state counter is off by one
+B2,Z4,blind,False,216,turrets fire across the whole floor
+B2,Z5,blind,False,254,the jump was quietly shortened by 110 px/s
+B2,R1,benign,True,238,
+B2,R2,benign,True,240,
+B2,R3,benign,True,241,
+B2,R4,benign,True,240,
+B2,R5,benign,True,240,
+B2,R6,benign,True,236,
+B3,clean build,clean,True,244,
+B3,F01,fault,False,243,weakened spring launch
+B3,F02,fault,False,240,combo no longer speeds the runner
+B3,F04,fault,False,80,one-way platforms became full walls
+B3,F05,fault,False,246,"landing tolerance narrowed, one-way tops miss"
+B3,F06,fault,False,245,falling off the world stopped costing a life
+B3,F07,fault,False,246,spring trigger band shrank by 16 px
+B3,F09,fault,True,246,one key no longer opens a one-key gate
+B3,F10,fault,False,275,"key pickup shrank to the icon, jumps now miss it"
+B3,F11,fault,False,240,a shut gate opens without any key
+B3,F12,fault,True,243,broken slab takes four times longer to come back
+B3,F13,fault,False,85,any tile crumbles while the player stands on another
+B3,F14,fault,True,242,slabs hold three times longer
+B3,F15,fault,True,242,respawned slab keeps its old timer
+B3,F16,fault,False,241,"respawn lands on the flag pole, not the pad"
+B3,F17,fault,False,242,checkpoint index off by one
+B3,F18,fault,False,243,respawn at the level ceiling
+B3,F19,fault,False,165,flag reachable while the boss is alive
+B3,F20,fault,False,184,"stomp tolerance removed, the boss cannot be hurt"
+B3,F21,fault,False,170,the boss dies from a single stomp
+B3,F22,fault,False,169,boss ignores its phase speed curve
+B3,F23,fault,False,242,score secretly pays for lives
+B3,F24,fault,False,242,one coin counts twice
+B3,F25,fault,False,245,best combo forgets earlier chains
+B3,F26,fault,False,247,combo never expires
+B3,F27,fault,False,249,step size changed to 50 Hz
+B3,F28,fault,False,246,the clock drifts 3 per cent
+B3,F29,fault,False,248,a wall clock entered the simulation
+B3,F30,fault,False,249,state schema grew an undocumented field
+B3,F31,fault,False,16,reset leaves the coin count from the last run
+B3,F32,fault,False,19,a fresh Game inherits the old lives
+B3,F33,fault,True,242,every floor refills the lives
+B3,F34,fault,False,136,"a pit grew to 430 px, past the jump"
+B3,F35,fault,False,242,the final flag floats 400 px up
+B3,F36,fault,False,172,the boss marker was dropped from the last floor
+B3,F37,fault,False,240,an enemy now floats 40 px above its platform
+B3,F38,fault,True,247,a gate now wants two keys but one floor ships one
+B3,H1,heldout,False,242,"spring over-tuned, launches past the design height"
+B3,H2,heldout,False,243,"the last gap widened to 240 px, past the jump"
+B3,H3,heldout,True,240,broken slabs respawn at double speed
+B3,H4,heldout,False,241,the boss silently gained a phase
+B3,H5,heldout,False,241,the timer reports five hundredths more than it has
+B3,H6,heldout,False,240,state rounds the x coordinate to one decimal
+B3,H7,heldout,False,245,"a key sank below the ground, unreachable"
+B3,H8,heldout,False,244,state schema gained a difficulty field
+B3,Z1,blind,False,243,coin pickup shrank to two pixels
+B3,Z2,blind,False,212,the first flag skips straight to the last floor
+B3,Z3,blind,False,241,the state counter is off by one
+B3,Z4,blind,False,218,turrets fire across the whole floor
+B3,Z5,blind,False,254,the jump was quietly shortened by 110 px/s
+B3,R1,benign,True,248,
+B3,R2,benign,True,246,
+B3,R3,benign,True,247,
+B3,R4,benign,True,240,
+B3,R5,benign,True,242,
+B3,R6,benign,True,240,
+Ours,clean build,clean,True,246,
+Ours,F01,fault,False,255,weakened spring launch
+Ours,F02,fault,False,244,combo no longer speeds the runner
+Ours,F04,fault,False,84,one-way platforms became full walls
+Ours,F05,fault,False,244,"landing tolerance narrowed, one-way tops miss"
+Ours,F06,fault,False,245,falling off the world stopped costing a life
+Ours,F07,fault,False,247,spring trigger band shrank by 16 px
+Ours,F09,fault,False,250,one key no longer opens a one-key gate
+Ours,F10,fault,False,281,"key pickup shrank to the icon, jumps now miss it"
+Ours,F11,fault,False,244,a shut gate opens without any key
+Ours,F12,fault,False,247,broken slab takes four times longer to come back
+Ours,F13,fault,False,87,any tile crumbles while the player stands on another
+Ours,F14,fault,False,245,slabs hold three times longer
+Ours,F15,fault,False,248,respawned slab keeps its old timer
+Ours,F16,fault,False,247,"respawn lands on the flag pole, not the pad"
+Ours,F17,fault,False,245,checkpoint index off by one
+Ours,F18,fault,False,247,respawn at the level ceiling
+Ours,F19,fault,False,169,flag reachable while the boss is alive
+Ours,F20,fault,False,190,"stomp tolerance removed, the boss cannot be hurt"
+Ours,F21,fault,False,175,the boss dies from a single stomp
+Ours,F22,fault,False,177,boss ignores its phase speed curve
+Ours,F23,fault,False,256,score secretly pays for lives
+Ours,F24,fault,False,249,one coin counts twice
+Ours,F25,fault,False,245,best combo forgets earlier chains
+Ours,F26,fault,False,248,combo never expires
+Ours,F27,fault,False,250,step size changed to 50 Hz
+Ours,F28,fault,False,248,the clock drifts 3 per cent
+Ours,F29,fault,False,250,a wall clock entered the simulation
+Ours,F30,fault,False,248,state schema grew an undocumented field
+Ours,F31,fault,False,17,reset leaves the coin count from the last run
+Ours,F32,fault,False,24,a fresh Game inherits the old lives
+Ours,F33,fault,False,245,every floor refills the lives
+Ours,F34,fault,False,140,"a pit grew to 430 px, past the jump"
+Ours,F35,fault,False,250,the final flag floats 400 px up
+Ours,F36,fault,False,174,the boss marker was dropped from the last floor
+Ours,F37,fault,False,246,an enemy now floats 40 px above its platform
+Ours,F38,fault,False,250,a gate now wants two keys but one floor ships one
+Ours,H1,heldout,False,247,"spring over-tuned, launches past the design height"
+Ours,H2,heldout,False,246,"the last gap widened to 240 px, past the jump"
+Ours,H3,heldout,True,246,broken slabs respawn at double speed
+Ours,H4,heldout,False,248,the boss silently gained a phase
+Ours,H5,heldout,False,247,the timer reports five hundredths more than it has
+Ours,H6,heldout,False,252,state rounds the x coordinate to one decimal
+Ours,H7,heldout,False,247,"a key sank below the ground, unreachable"
+Ours,H8,heldout,False,254,state schema gained a difficulty field
+Ours,Z1,blind,False,244,coin pickup shrank to two pixels
+Ours,Z2,blind,False,213,the first flag skips straight to the last floor
+Ours,Z3,blind,False,246,the state counter is off by one
+Ours,Z4,blind,False,224,turrets fire across the whole floor
+Ours,Z5,blind,False,264,the jump was quietly shortened by 110 px/s
+Ours,R1,benign,True,251,
+Ours,R2,benign,True,249,
+Ours,R3,benign,True,250,
+Ours,R4,benign,True,247,
+Ours,R5,benign,True,250,
+Ours,R6,benign,True,250,
