@@ -35,9 +35,9 @@ the works, the skyline, with a three-phase boss on the last floor.
 ## Run the tests and the checker
 
 ```bash
-python -m unittest discover -s tests -t .        # 38 unit tests
-python checker/probe.py . --scenario all         # full verdict, JSON
-python checker/experiment.py                     # 5 policies on 56 cases
+cd game && python -m unittest discover -s tests -t .   # 38 unit tests
+cd .. && python checker/probe.py . --scenario all      # full verdict, JSON
+python checker/experiment.py                           # 5 policies on 56 cases
 ```
 
 XIE Taoyu, 3230773, MScCT, Lingnan University, CDT501 Section 3.
